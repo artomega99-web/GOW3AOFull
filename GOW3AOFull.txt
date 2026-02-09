@@ -1,0 +1,235 @@
+# =====================================================
+# INFO GENERAL DEL LAUNCHER
+# =====================================================
+
+VERSION=1.1.2
+
+
+# =====================================================
+# ACTUALIZACIONES PUBLICAS
+# =====================================================
+
+#UPDATES_PUBLICAS
+https://drive.google.com/drive/folders/1G84OlWOcDnSoJmG0DJIQpOukXdjCnl7N?usp=sharing
+https://drive.google.com/drive/folders/1rXMKTOFbAigRjH3n0URcQMMeaOnk4oNh?usp=sharing
+https://drive.google.com/drive/folders/1ENf3fZqlvL0E1O3Hz_5Mj6s7ZkWxnY61?usp=sharing
+https://drive.google.com/drive/folders/1ArwFGBEEmMzt7b0w-Y4iuX5ePWEqCmu9?usp=sharing
+https://drive.google.com/drive/folders/1yygyzkv6D1FiZJ4M3cwa-a23CQERfFN-?usp=sharing
+https://drive.google.com/drive/folders/13xYcBM_UsjtuzsvvwM1GZ-qsMHoyqneT?usp=sharing
+https://drive.google.com/drive/folders/12z49VvmyPm4X21y7FhZSkpfRUb7Shcah?usp=drive_link
+https://drive.google.com/drive/folders/1MvhMJz9XAgEl5P_OwU6u4_WgYs_8rbLx?usp=sharing
+
+
+# =====================================================
+# ACTUALIZACIONES PRIVADAS
+# =====================================================
+
+#UPDATES_PRIVADAS
+https://drive.google.com/drive/folders/1YYvPWZWXcisINH2KmNOa6mFGBNlApgdo?usp=drive_link
+https://drive.google.com/drive/folders/10gXOoW6So5pAm7_mcN-tqw7O8n_olewD?usp=drive_link
+https://drive.google.com/drive/folders/17bFAHVJxvWvhD83rJdHB3wVUknSDx29k?usp=drive_link
+
+# =====================================================
+# AVISO PUBLICO (SOLO PUBLICO)
+# =====================================================
+
+AVISO_PUBLICO_ID=msg_2026_02
+
+AVISO_PUBLICO_TITULO_ES=Novedades y Mejoras
+AVISO_PUBLICO_TEXTO_ES=VOLVER A DESCARGAR Y INSTALAR LA PARTE 8. Se realizarán cambios importantes en el Omega Manager. Ver más en Configuración - Novedades.
+
+AVISO_PUBLICO_TITULO_EN=News and Improvements
+AVISO_PUBLICO_TEXTO_EN=DOWNLOAD AND INSTALL PART 8 AGAIN. Important changes will be made to the Omega Manager. See more in Settings - Changelog.
+
+
+# =====================================================
+# AVISO PRIVADO (SOLO PRIVADO)
+# =====================================================
+
+AVISO_PRIVADO_ID=dev_2026_01
+
+AVISO_PRIVADO_TITULO_ES=Aviso para testers
+AVISO_PRIVADO_TEXTO_ES=Esto solo lo ve privada.
+
+AVISO_PRIVADO_TITULO_EN=Private Notice
+AVISO_PRIVADO_TEXTO_EN=Only private users see this.
+
+
+# =====================================================
+# NOTAS ROTATIVAS (TODOS)
+# =====================================================
+
+#NOTAS_ES
+IMPORTANTE: Tener suficiente memoria libre para la instalación o dará error.
+Recuerda instalar las actualizaciones en orden.
+En Horda, tus cambios se guardan incluyendo el inventario aunque no se muestre al volver a abrir el Manager.
+Gracias por jugar ArtOmega Beta.
+Creado por D117, Lonely Wolf y CrisOvO.
+Modo Bestia Elite desarrollado por LATEXXJUGGERNUT y Strlye.
+¿Tienes problemas? Visita el Discord de la comunidad.
+Al instalar el juego o una actualización puede tomar unos minutos.
+Los accesos directos pueden ayudarte a iniciar más rápido.
+Instala WinRAR para evitar errores con archivos comprimidos.
+ArtOmega agradece tu apoyo constante.
+La instalación del juego puede ser en la ubicación que tú quieras.
+El juego base requiere aproximadamente 20GB en la unidad C:.
+El contenido extra puede no funcionar si no estás al día con las actualizaciones.
+Si encuentras un error, repórtalo en Discord en la sección #bugs-avisos.
+Enoth estuvo aquí.
+NOVEDAD: Tu nombre ya no se borrará después de esta actualización.
+NOVEDAD: Nuevos personajes para Horda, Bestia y Multijugador.
+Juega seguido y tu nombre podría aparecer aquí con una nota tuya.
+NOVEDAD: Nuevos mapas disponibles.
+AVISO: En algún momento las actualizaciones 5 y 6 se unificarán.
+AVISO: Se solucionó el error de selección del modo FFA en el Manager.
+
+#NOTAS_EN
+IMPORTANT: Make sure you have enough free disk space or installation may fail.
+Remember to install updates in order.
+In Horde mode, your changes are saved including inventory even if not shown after reopening the Manager.
+Thanks for playing ArtOmega Beta.
+Created by D117, Lonely Wolf and CrisOvO.
+Elite Beast Mode developed by LATEXXJUGGERNUT and Strlye.
+Having issues? Visit the community Discord.
+Installing the game or an update may take a few minutes.
+Shortcuts can help you launch the game faster.
+Install WinRAR to avoid compressed file errors.
+ArtOmega appreciates your continued support.
+The game can be installed in any location you choose.
+Base game requires approximately 20GB on drive C:.
+Extra content may not work if you are not up to date.
+If you find a bug, report it on Discord in the #bugs-notices section.
+Enoth was here.
+NEW: Your player name will no longer reset after this update.
+NEW: New characters for Horde, Beast and Multiplayer.
+Play often and your name might appear here with your own note.
+NEW: New maps available.
+NOTICE: Updates 5 and 6 may be merged in the future.
+NOTICE: Fixed FFA mode selection issue in the Manager.
+
+
+# =====================================================
+# CHANGELOG PUBLICO
+# =====================================================
+
+#CHANGELOG_PUBLICO
+[2026-01-10]
+- Esp
+- Corrección de Rager Transformado MP
+- Corrección de Myrrah Pesadilla MP
+- Nuevas imágenes para Mark V y Anya Control
+- Eliminado el input para desbloquear fortificaciones con el botón "Y"
+- Todas las fortificaciones ahora están desbloqueadas permanentemente
+- Las fortificaciones se muestran visualmente en nivel 1, pero están totalmente desbloqueadas
+- MANAGER
+- Implementación del sistema de idioma (ES / EN)
+- Ampliación del diccionario de idiomas (aún faltan más traducciones)
+- El idioma seleccionado ahora se guarda correctamente
+- Los nuevos paquetes de contenido ahora pueden recibirse vía internet (El paquete de contenido TEST/Prueba solo es para eso no tiene nada nuevo)
+- Nuevo sistema de mensajes de alerta para avisos y novedades importantes
+- ENG
+- Fixed Transformed Rager MP
+- Fixed Nightmare Myrrah MP
+- New images added for Mark V and Anya Control
+- Removed the input to unlock fortifications using the "Y" button
+- All fortifications are now permanently unlocked
+- Fortifications are visually shown as level 1 but are fully unlocked
+- MANAGER
+- Language system implemented (ES / EN)
+- Language dictionary expanded (more translations still pending)
+- Selected language is now saved correctly
+- New content packs can now be delivered via internet (The TEST/Prueba content package is only for that purpose; it doesn't contain anything new.)
+- New alert message system for important notices and updates
+
+[2025-12-28]
+- ESM
+- Agregando novedades al manager
+- ENG
+- Adding new features to the manager
+
+# =====================================================
+# CHANGELOG PRIVADO
+# =====================================================
+
+#CHANGELOG_PRIVADO
+[2026-01-10]
+- Esp
+- Corrección de Rager Transformado MP
+- Corrección de Myrrah Pesadilla MP
+- Nuevas imágenes para Mark V y Anya Control
+- Eliminado el input para desbloquear fortificaciones con el botón "Y"
+- Todas las fortificaciones ahora están desbloqueadas permanentemente
+- Las fortificaciones se muestran visualmente en nivel 1, pero están totalmente desbloqueadas
+- MANAGER
+- Implementación del sistema de idioma (ES / EN)
+- Ampliación del diccionario de idiomas (aún faltan más traducciones)
+- El idioma seleccionado ahora se guarda correctamente
+- Los nuevos paquetes de contenido ahora pueden recibirse vía internet (El paquete de contenido TEST/Prueba solo es para eso no tiene nada nuevo)
+- Nuevo sistema de mensajes de alerta para avisos y novedades importantes
+- ENG
+- Fixed Transformed Rager MP
+- Fixed Nightmare Myrrah MP
+- New images added for Mark V and Anya Control
+- Removed the input to unlock fortifications using the "Y" button
+- All fortifications are now permanently unlocked
+- Fortifications are visually shown as level 1 but are fully unlocked
+- MANAGER
+- Language system implemented (ES / EN)
+- Language dictionary expanded (more translations still pending)
+- Selected language is now saved correctly
+- New content packs can now be delivered via internet (The TEST/Prueba content package is only for that purpose; it doesn't contain anything new.)
+- New alert message system for important notices and updates
+
+[2025-12-28]
+- ESM
+- Agregando novedades al manager
+- ENG
+- Adding new features to the manager
+
+# =====================================================
+# PACKS DE CONTENIDO (UNIFICADOS)
+# =====================================================
+
+
+# =====================================================
+# PACK DISPONIBLE EN PUBLICA Y PRIVADA
+# =====================================================
+
+PACK_ID=Prueba/Test
+PACK_PUBLICA_ONLY=true
+
+PACK_NOMBRE_ES=Pack permitido en pública
+PACK_DESC_ES=Este pack aparece tanto en versión pública como privada.
+
+PACK_NOMBRE_EN=Public Allowed Pack
+PACK_DESC_EN=This pack is available in both public and private builds.
+
+PACK_INI_BEGIN
+[Chirlis COGCharacterSummary]
+ClassPathName=GearGameContent.GearPawn_COGChirlis
+PortraitIcon=(ImagePathName="UI_Portraits.UI_MPChar_Cog",Coordinates=(U=110,V=138,UL=110,VL=138))
+ProfileId=CMPC_chir
+bIsLeader=false
+bIsDisabled=false
+PACK_INI_END
+
+
+# =====================================================
+# PACK EXCLUSIVO PRIVADO (NO TIENE FLAG)
+# =====================================================
+
+PACK_ID=DevOnly
+
+PACK_NOMBRE_ES=Pack exclusivo privado
+PACK_DESC_ES=Este contenido solo aparece en la versión privada.
+
+PACK_NOMBRE_EN=Private Exclusive Pack
+PACK_DESC_EN=This content is only visible in the private build.
+
+PACK_INI_BEGIN
+[DevOnlyCharacterSummary]
+ClassPathName=GearGameContent.GearPawn_PrivateDev
+ProfileId=DEV_PRIVATE
+bIsLeader=true
+bIsDisabled=false
+PACK_INI_END
